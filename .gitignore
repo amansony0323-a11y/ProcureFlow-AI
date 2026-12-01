@@ -1,0 +1,28 @@
+﻿# Python
+__pycache__/
+*.py[cod]
+*.db
+*.sqlite3
+.venv/
+venv/
+.pytest_cache/
+backend/uploads/*
+backend/generated_pos/*
+!backend/uploads/.gitkeep
+!backend/generated_pos/.gitkeep
+
+# Node / Frontend
+frontend/node_modules/
+frontend/dist/
+
+# Environment files
+.env
+backend/.env
+frontend/.env
+.DS_Store
+.env.local
+.env.*.local
+backend/.env.*
+!backend/.env.example
+frontend/.env.*
+!frontend/.env.example

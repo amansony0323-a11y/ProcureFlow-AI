@@ -1,0 +1,9 @@
+INTERNAL REQUEST NOTE
+Request Title: Marketing Trade Show Display Screens
+Item Name: UltraSharp 32-inch 4K Conference Display
+Description: Dual monitor stands and 4K displays for upcoming annual expo booth.
+Quantity: 4
+Department: Marketing
+Requester Name: Sneha Kulkarni
+Priority: MEDIUM
+Business Justification: Needed for product demo kiosk.

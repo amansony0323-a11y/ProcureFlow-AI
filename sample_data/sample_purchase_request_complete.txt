@@ -1,0 +1,12 @@
+PROCUREMENT PURCHASE REQUEST MEMORANDUM
+Request Title: Cloud Engineering Laptops Expansion Q4
+Item Name: Enterprise Developer Laptop 16-inch (32GB RAM, 1TB SSD)
+Description: High-memory developer workstations with Linux/Windows dual-boot support and 3-year enterprise warranty.
+Quantity: 6
+Department: Engineering
+Estimated Unit Price: 68000
+Total Budget: 450000
+Required Delivery Date: 2026-12-15
+Business Justification: Provisioning laptops for 6 incoming backend engineers joining the automation platform squad.
+Requester Name: Ananya Sharma
+Priority: HIGH
